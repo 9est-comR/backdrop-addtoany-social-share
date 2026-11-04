@@ -1,0 +1,154 @@
+<div id="backdrop-addtoany-share">
+
+<div class="backdrop-share-heading">
+แบ่งปันสิ่งนี้
+</div>
+
+<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+
+<div class="backdrop-share-social">
+  <a class="a2a_button_facebook"></a>
+  <a class="a2a_button_line"></a>
+  <a class="a2a_button_x"></a>
+  <a class="a2a_button_whatsapp"></a>
+  <a class="a2a_button_pinterest"></a>
+  <a class="a2a_button_linkedin"></a>
+  <a class="a2a_button_email"></a>
+</div>
+
+<div class="backdrop-share-other-label">
+  ช่องทางอื่นๆ
+</div>
+
+<a class="a2a_dd backdrop-share-universal" href="https://www.addtoany.com/share">Share</a>
+
+
+</div>
+
+</div>
+
+<style>
+#backdrop-addtoany-share {
+width: 100%;
+margin: 24px 0;
+padding: 16px 0;
+clear: both;
+box-sizing: border-box;
+}
+
+#backdrop-addtoany-share .backdrop-share-heading {
+font-size: 17px;
+font-weight: 700;
+color: #333333;
+margin-bottom: 14px;
+line-height: 1.5;
+}
+
+#backdrop-addtoany-share .backdrop-share-social {
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 10px;
+margin-bottom: 17px;
+}
+
+#backdrop-addtoany-share .a2a_svg {
+border-radius: 9px !important;
+transition: transform .2s ease, box-shadow .2s ease;
+}
+
+#backdrop-addtoany-share .backdrop-share-social a:hover .a2a_svg {
+transform: translateY(-3px);
+box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+#backdrop-addtoany-share .backdrop-share-other-label {
+font-size: 14px;
+color: #666666;
+font-weight: 600;
+margin-bottom: 9px;
+}
+
+#backdrop-addtoany-share .backdrop-share-universal {
+display: inline-flex !important;
+align-items: center;
+justify-content: center;
+min-height: 42px;
+min-width: 105px;
+padding: 0 18px;
+background: #303943;
+color: #ffffff !important;
+border: 0;
+border-radius: 9px;
+text-decoration: none !important;
+font-size: 14px;
+font-weight: 600;
+line-height: 1;
+box-sizing: border-box;
+transition: all .2s ease;
+}
+
+#backdrop-addtoany-share .backdrop-share-universal:hover {
+background: #1d2731;
+color: #ffffff !important;
+transform: translateY(-2px);
+}
+
+@media screen and (max-width: 767px) {
+#backdrop-addtoany-share {
+margin: 18px 0;
+padding: 12px 0;
+}
+
+#backdrop-addtoany-share .backdrop-share-heading {
+font-size: 16px;
+}
+
+#backdrop-addtoany-share .backdrop-share-social {
+gap: 8px;
+}
+
+#backdrop-addtoany-share .backdrop-share-universal {
+min-height: 44px;
+}
+}
+</style>
+
+<script>
+(function() {
+"use strict";
+
+var scriptUrl = "https://static.addtoany.com/menu/page.js";
+var wrapper = document.getElementById("backdrop-addtoany-share");
+
+if (!wrapper) {
+return;
+}
+
+window.a2a_config = window.a2a_config || {};
+window.a2a_config.locale = "th";
+window.a2a_config.linkname = document.title;
+window.a2a_config.linkurl = window.location.href;
+
+if (
+window.a2a &&
+typeof window.a2a.init === "function"
+) {
+window.a2a.init("page");
+return;
+}
+
+if (
+document.querySelector(
+'script[src="' + scriptUrl + '"]'
+)
+) {
+return;
+}
+
+var script = document.createElement("script");
+script.src = scriptUrl;
+script.async = true;
+document.body.appendChild(script);
+})();
+</script>
