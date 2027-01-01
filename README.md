@@ -31,15 +31,20 @@ The solution uses a reusable Custom Block with HTML, CSS, and JavaScript.
 ## Installation
 
 1. Log in to your Backdrop CMS administration panel.
-2. Navigate to Structure → Layouts.
-3. Open the Node Layout where you want to display social sharing buttons.
-4. Add a new Custom Block.
-5. Select Raw HTML.
-6. Copy the complete code from `code/addtoany-social-share.html`.
-7. Save the Custom Block.
-8. Configure Visibility Conditions to control which Content Types display the sharing buttons.
-9. Save the Layout and clear the Backdrop cache.
-10. Test the sharing buttons on your website.
+2. Navigate to **Administer → Structure → Layouts**.
+3. Open an existing layout for content pages, or click **+ Add new layout** to create one:
+   - Enter a layout name (for example, `Node Layout`).
+   - Select your preferred layout template.
+   - Set **Path** to `node/%` so the layout applies to content nodes.
+   - *(Optional)* Add a layout **Visibility condition** (such as `Node: Type is Article`) if you want this layout to apply only to specific content types.
+   - Click **Create layout**.
+4. In the region where you want the buttons to appear (for example, **Content**, below **Main page content**), click **Add block** and select **Add custom block**.
+5. Set **Block title type** to **No title** (the provided HTML already includes a heading).
+6. Select **Raw HTML** as the text format so Backdrop does not strip the `<style>` and `<script>` tags.
+7. Copy and paste the complete code from `code/addtoany-social-share.html` into the block content field.
+8. *(Optional)* Configure **Visibility conditions** on the block to control which content types display the sharing buttons (for example, excluding Basic Page).
+9. Click **Add block**, verify the block placement, and click **Save layout** at the bottom of the page (changes are not saved until you click **Save layout**).
+10. Clear the Backdrop cache if needed and test the sharing buttons on your website.
 
 ## Content Type Visibility
 
